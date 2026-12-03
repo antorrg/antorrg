@@ -19,6 +19,8 @@ Librería para validación, tipado y sanitización de requests en Express. Inclu
 - Repo: https://github.com/antorrg/req-valid-express  
 
 - NPM: https://www.npmjs.com/package/req-valid-express
+
+- Docs: https://antorrg.github.io/req-valid-express
   
 ### 2) servers-creator — NPM package / CLI (TypeScript)
 CLI interactivo y sin dependencias para generar proyectos backend en TypeScript
